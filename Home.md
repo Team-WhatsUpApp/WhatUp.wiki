@@ -5,6 +5,5 @@ Welcome to the WhatsUp wiki!
 
 ## Resources
 
-***
 * [Google Maps API](https://developers.google.com/maps/)
 * [Yelp API](https://www.yelp.com/developers/documentation/v3/business_search)
