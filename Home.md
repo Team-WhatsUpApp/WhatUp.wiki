@@ -1,3 +1,3 @@
 Welcome to the WhatsUp wiki!
 
-**#WhatsUp** is a locally based _E-commerce_ marketplace application, connecting subscribers with local merchants. It is developed with the SpringBoot Framework (_Java_) and MySQL database. Additionally, **#WhatsUp** leverages both the Google Maps and Yelp APIs.
+**#WhatsUp** is a locally based _E-commerce_ marketplace application, connecting subscribers with local merchants. It is developed with the _**SpringBoot Framework**_ (_Java_) and _**MySQL**_ database. Additionally, **#WhatsUp** leverages both the _**Google Maps**_ and _**Yelp**_ APIs.
